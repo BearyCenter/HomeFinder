@@ -1,0 +1,5 @@
+{
+  "name": "Thai Real Estate Explorer",
+  "description": "A responsive map-based real estate application for Bangkok and surrounding areas, featuring interactive markers, property details, and LINE integration.",
+  "requestFramePermissions": []
+}
